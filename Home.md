@@ -10,6 +10,6 @@
 
 ### ongoing projects
 
- * jet identification in semi-leptonic WV vector boson scattering at the LHC
+ * [jet identification in semi-leptonic WV vector boson scattering at the LHC](https://github.com/UniMiBAnalyses/VBSlvjj/wiki/jet-ID-in-VW)
 
 ## fully-leptonic final state
