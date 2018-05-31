@@ -17,4 +17,4 @@
 
 ### ongoing projects
 
- * determination of the process energy scale for each event, based on MVA
+ * [determination of the process energy scale for each event, based on MVA](https://github.com/UniMiBAnalyses/VBSlvjj/wiki/VBS-scale-through-NN)
