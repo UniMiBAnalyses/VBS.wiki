@@ -1,5 +1,9 @@
 # Vector Boson Scattering Studies in Milano-Bicocca
 
+## useful links
+
+ * [introduction to LHE files](https://www.dropbox.com/s/31dld1o4927b83t/LHEreading.pdf?dl=0)
+
 ## semi-leptonic final state
 
 ### ongoing projects
