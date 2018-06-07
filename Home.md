@@ -7,7 +7,7 @@
 ## ongoing projects
 
  * [jet identification in semi-leptonic WV vector boson scattering at the LHC](https://github.com/UniMiBAnalyses/VBSlvjj/wiki/jet-ID-in-VW)
- * determination of the z-component of the neutrino momentum
+ * [determination of the z-component of the neutrino momentum](https://github.com/UniMiBAnalyses/VBSlvjj/wiki/determination-of-the-z-component-of-the-neutrino-momentum)
 
 ## samples available
 
